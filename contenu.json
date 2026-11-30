@@ -75,22 +75,22 @@
     {
      "q": "Comment s'appelait Arc'teryx avant 1991 ?",
      "options": [
-      "Bird Gear",
       "Rock Solid",
-      "Coast Mountain"
+      "Coast Mountain",
+      "Bird Gear"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Dave Lane l'avait créée en 1989 sous ce nom, pour vendre des baudriers.",
      "ko": "Non : c'était Rock Solid, une marque de baudriers et de sacs à magnésie."
     },
     {
      "q": "Quel produit a lancé la réputation de la marque ?",
      "options": [
-      "La doudoune Atom",
       "Le baudrier Vapor",
-      "Le bonnet Bird Head"
+      "Le bonnet Bird Head",
+      "La doudoune Atom"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Un baudrier thermolaminé, bien avant les vestes.",
      "ko": "Non : c'est le baudrier Vapor, thermolaminé, bien avant les vestes."
     },
@@ -156,11 +156,11 @@
     {
      "q": "Quel animal donne son nom à la marque ?",
      "options": [
-      "Un ptérodactyle",
       "Un archéoptéryx",
-      "Un vélociraptor"
+      "Un vélociraptor",
+      "Un ptérodactyle"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Un fossile de transition entre dinosaure et oiseau.",
      "ko": "Non : c'est l'archéoptéryx, mi-dinosaure, mi-oiseau."
     },
@@ -177,11 +177,11 @@
     {
      "q": "Quel surnom les fans donnent-ils à la marque ?",
      "options": [
-      "Dead Bird",
       "Rock Bird",
+      "Dead Bird",
       "Fossil Gear"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "L'oiseau mort, en référence au squelette du logo. Le siège de North Vancouver porte le même surnom.",
      "ko": "Non : c'est Dead Bird, l'oiseau mort."
     }
@@ -236,10 +236,10 @@
      "q": "Qui a inventé la membrane Gore-Tex ?",
      "options": [
       "Dave Lane",
-      "Bob Gore",
-      "Jeremy Guard"
+      "Jeremy Guard",
+      "Bob Gore"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "En 1969, en étirant d'un coup sec du PTFE chauffé.",
      "ko": "Non : c'est Bob Gore, en 1969, vingt ans avant Arc'teryx."
     },
@@ -257,10 +257,10 @@
      "q": "Quelle part d'une membrane Gore-Tex est faite d'air ?",
      "options": [
       "10 %",
-      "40 %",
-      "70 %"
+      "70 %",
+      "40 %"
      ],
-     "bonne": 2,
+     "bonne": 1,
      "ok": "70 % d'air, répartis en milliards de pores.",
      "ko": "Non : environ 70 %. La membrane est surtout du vide."
     }
@@ -401,22 +401,22 @@
     {
      "q": "Par quoi Gore remplace-t-il l'ePTFE ?",
      "options": [
-      "De l'ePE",
+      "Du néoprène",
       "Du PVC",
-      "Du néoprène"
+      "De l'ePE"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Du polyéthylène expansé, sans PFAS ajoutés.",
      "ko": "Non : c'est l'ePE, du polyéthylène expansé sans PFAS ajoutés."
     },
     {
      "q": "Quel est l'intrus ?",
      "options": [
+      "ePE",
       "PTFE",
-      "PFOA",
-      "ePE"
+      "PFOA"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "L'ePE est le remplaçant ; le PTFE et le PFOA sont dans la famille des PFAS.",
      "ko": "Non : l'intrus est l'ePE, la matière sans PFAS ajoutés. PTFE et PFOA sont des PFAS."
     },
@@ -548,11 +548,11 @@
     {
      "q": "Parmi ces coques, laquelle est la plus légère ?",
      "options": [
-      "Alpha SV",
       "Beta SV",
-      "Beta AR"
+      "Beta AR",
+      "Alpha SV"
      ],
-     "bonne": 2,
+     "bonne": 1,
      "ok": "La Beta AR fait 460 g, contre 480 g pour la Beta SV et 492 g pour l'Alpha SV.",
      "ko": "Non : c'est la Beta AR, 460 g. La Beta SV fait 480 g et l'Alpha SV 492 g."
     }
@@ -612,11 +612,11 @@
     {
      "q": "Laquelle de ces vestes est isolée en duvet ?",
      "options": [
-      "Atom",
       "Proton",
-      "Cerium"
+      "Cerium",
+      "Atom"
      ],
-     "bonne": 2,
+     "bonne": 1,
      "ok": "La Cerium, avec du duvet d'oie 850 cuin et du synthétique aux zones humides.",
      "ko": "Non : c'est la Cerium. L'Atom et la Proton sont synthétiques."
     },
@@ -724,11 +724,11 @@
     {
      "q": "À quel prix s'attendre pour une Alpha SV neuve en France ?",
      "options": [
-      "500 €",
       "900 €",
+      "500 €",
       "1 500 €"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "900 €, pour 492 g.",
      "ko": "Non : 900 €, relevé sur le site officiel le 30/11/2026."
     },
@@ -806,9 +806,9 @@
     {
      "q": "Quel groupe mène le rachat d'Amer Sports en 2019 ?",
      "options": [
-      "Li-Ning",
+      "Xiaomi",
       "Anta",
-      "Xiaomi"
+      "Li-Ning"
      ],
      "bonne": 1,
      "ok": "Anta Sports, à 40 € l'action, environ 4,6 Md€.",
@@ -817,11 +817,11 @@
     {
      "q": "Quel est l'intrus parmi les marques d'Amer Sports ?",
      "options": [
-      "Salomon",
       "Wilson",
-      "Nike"
+      "Nike",
+      "Salomon"
      ],
-     "bonne": 2,
+     "bonne": 1,
      "ok": "Nike est indépendante ; Salomon, Wilson et Peak Performance appartiennent à Amer.",
      "ko": "Non : l'intrus est Nike. Salomon et Wilson appartiennent à Amer Sports."
     },
@@ -889,11 +889,11 @@
     {
      "q": "Combien a vendu le pôle d'Arc'teryx en 2025 ?",
      "options": [
-      "0,9 Md$",
       "2,86 Md$",
-      "6,6 Md$"
+      "6,6 Md$",
+      "0,9 Md$"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "+30 % en un an, et le dernier trimestre a été le meilleur.",
      "ko": "Non : 6,6 Md$, c'est tout Amer Sports. Le pôle d'Arc'teryx, c'est 2,86 Md$."
     },
@@ -976,22 +976,22 @@
     {
      "q": "Quelle part sort de l'atelier de Colombie-Britannique ?",
      "options": [
-      "5 %",
       "50 %",
+      "5 %",
       "95 %"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Les pièces les plus techniques et les prototypes.",
      "ko": "Non : 5 % seulement. Le reste est fait surtout en Asie."
     },
     {
      "q": "Où est cousue la Beta AR ?",
      "options": [
-      "Au Canada",
       "Au Vietnam",
+      "Au Canada",
       "Au Portugal"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Le tissu vient de Chine, la couture se fait au Vietnam.",
      "ko": "Non : au Vietnam, avec un tissu teint en Chine."
     },
@@ -1055,22 +1055,22 @@
     {
      "q": "Combien coûte une Beta AR en France, hors promo ?",
      "options": [
-      "350 €",
       "650 €",
-      "1 200 €"
+      "1 200 €",
+      "350 €"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Et 520 € pendant le Black Friday 2026.",
      "ko": "Non : 650 €, et 520 € pendant le Black Friday 2026."
     },
     {
      "q": "Sur Vinted, à quel prix médian demandé s'attendre pour une Atom ?",
      "options": [
+      "400 €",
       "30 €",
-      "160 €",
-      "400 €"
+      "160 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Environ 164 € le 30/11/2026, pour 280 € neuve.",
      "ko": "Non : environ 164 € le 30/11/2026, pour 280 € neuve."
     },
@@ -1138,9 +1138,9 @@
     {
      "q": "Quelle coque 3 couches coûte environ 35 % de moins que la Beta AR ?",
      "options": [
-      "Mammut Nordwand",
+      "Haglöfs Roc Nordic",
       "Patagonia Triolet",
-      "Haglöfs Roc Nordic"
+      "Mammut Nordwand"
      ],
      "bonne": 1,
      "ok": "420 €, en Gore-Tex ePE 3 couches aussi.",
@@ -1159,11 +1159,11 @@
     {
      "q": "Quelle marque vend une coque pour environ 126 € au Japon ?",
      "options": [
-      "Montbell",
       "Mammut",
-      "Norrøna"
+      "Norrøna",
+      "Montbell"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Montbell, avec sa membrane maison Super Dry Tec.",
      "ko": "Non : c'est Montbell. Mammut et Norrøna vendent plus de 500 €."
     }
@@ -1270,11 +1270,11 @@
     {
      "q": "Depuis le 1er novembre 2026, comment marche la détaxe au Japon ?",
      "options": [
-      "Immédiate en boutique",
       "Remboursée à la sortie du pays",
-      "Supprimée"
+      "Supprimée",
+      "Immédiate en boutique"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Tu paies TTC, tu es remboursé à l'aéroport.",
      "ko": "Non : tu paies TTC en boutique, puis tu es remboursé à l'aéroport en partant."
     },
@@ -1282,10 +1282,10 @@
      "q": "Quel achat minimum, hors taxe, dans le même magasin le même jour ?",
      "options": [
       "500 ¥",
-      "5 000 ¥",
-      "50 000 ¥"
+      "50 000 ¥",
+      "5 000 ¥"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "5 000 ¥ hors taxe, au même endroit le même jour.",
      "ko": "Non : le seuil est de 5 000 ¥ hors taxe, au même endroit le même jour."
     },
@@ -1302,10 +1302,10 @@
     {
      "q": "Hors taxes, où la Beta AR est-elle la moins chère ?",
      "options": [
-      "En France, 542 €",
-      "Au Japon, 572 €"
+      "Au Japon, 572 €",
+      "En France, 542 €"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "En France : 650 € TTC font 542 € hors TVA, contre 572 € hors taxe au Japon.",
      "ko": "Non : hors taxes, la France est à 542 € et le Japon à 572 €. L'écart vient de la taxe supprimée à la sortie."
     }
@@ -1365,9 +1365,9 @@
     {
      "q": "Qui a lancé le mot « gorpcore » ?",
      "options": [
-      "Vogue",
+      "GQ",
       "The Cut",
-      "GQ"
+      "Vogue"
      ],
      "bonne": 1,
      "ok": "Le 25 mai 2017, pour se moquer.",
@@ -1376,11 +1376,11 @@
     {
      "q": "En Chine, avec quoi forme-t-elle les « trois trésors de l'homme d'âge mûr » ?",
      "options": [
-      "L'alcool Moutai et la pêche",
+      "iPhone et golf",
       "Rolex et Porsche",
-      "iPhone et golf"
+      "L'alcool Moutai et la pêche"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Une moquerie des achats de statut des quadragénaires.",
      "ko": "Non : c'est le Moutai et le matériel de pêche."
     },
@@ -1445,11 +1445,11 @@
     {
      "q": "Quel artiste a conçu les feux d'artifice ?",
      "options": [
+      "Takashi Murakami",
       "Ai Weiwei",
-      "Cai Guo-Qiang",
-      "Takashi Murakami"
+      "Cai Guo-Qiang"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Un artiste chinois connu pour ses œuvres à la poudre.",
      "ko": "Non : c'est Cai Guo-Qiang, artiste de la poudre à canon."
     },
@@ -1538,11 +1538,11 @@
     {
      "q": "Ta veste ne perle plus. Premier réflexe ?",
      "options": [
-      "La racheter",
       "La laver puis la sécher",
-      "La laisser au soleil"
+      "La laisser au soleil",
+      "La racheter"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "La chaleur douce du séchage réactive le déperlant.",
      "ko": "Non : lave-la, puis sèche-la au sèche-linge doux pour réactiver le déperlant."
     },
@@ -1559,11 +1559,11 @@
     {
      "q": "Quel produit faut-il éviter au lavage d'une coque ?",
      "options": [
-      "Un détergent technique",
       "L'adoucissant",
-      "Un double rinçage"
+      "Un double rinçage",
+      "Un détergent technique"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Pas d'adoucissant : il gêne le traitement déperlant.",
      "ko": "Non : c'est l'adoucissant qu'il faut éviter, pas le détergent technique ni le rinçage."
     }
@@ -1700,5 +1700,6 @@
   "Shigatse : 钉钉, CC BY-SA 4.0",
   "Logo brodé : Olgierd, CC BY 2.0",
   "Sac et boucles, OutDoor 2018 : Matti Blume, CC BY-SA 4.0"
- ]
+ ],
+ "_melange": true
 }
